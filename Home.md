@@ -2,7 +2,7 @@
 
 Logo:
 
-![](file:///D:/eyfik/Pictures/Logo.png)
+![](https://github.com/Jomundur13/vesm-1h21/blob/main/Logo.png)
 
 Hulstrið:
 
