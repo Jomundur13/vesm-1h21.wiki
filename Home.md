@@ -2,4 +2,4 @@
 
 Logo:
 
-![](file:///D:/eyfik/Pictures/Logo.png)
+![](D:/eyfik/Pictures/Logo.png)
